@@ -1,2 +1,3 @@
 # embodied-ai-journey
-23个月之旅
+A 23-month-long trip
+Gonna get a little better every single day!
